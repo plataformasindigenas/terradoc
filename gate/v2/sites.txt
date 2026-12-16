@@ -4,5 +4,5 @@
 boeenomoto master
 enawenenawe master
 portal master www portal
-paresi inicio
+paresi master
 terena inicio

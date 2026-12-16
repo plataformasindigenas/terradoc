@@ -14,6 +14,10 @@ default_branch = master
 url = https://github.com/plataformasindigenas/boeenomoto.git
 default_branch = master
 
+[paresi]
+url = https://github.com/plataformasindigenas/paresi.git
+default_branch = master
+
 # One repository, two sites: `refs` names the namespace its workflow publishes
 # into (default refs/sites). www publishes refs/portal/* and refs/landing/*.
 [plataformas]
