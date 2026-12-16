@@ -549,13 +549,21 @@ peça ao Tiago.
 
 ## 8. Começar uma plataforma nova
 
-Duas plataformas novas já começaram, em 2026-11-19: **Haliti-Paresi** (repositório `paresi`) e
-**Terena** (`terena`). Por enquanto têm só a enciclopédia e a bibliografia, a partir de fontes
-publicadas, e estão em prévia no ramo `inicio`
-(<https://previews.terradoc.org/paresi/inicio/>, <https://previews.terradoc.org/terena/inicio/>);
-o `master` só recebe o site quando a comunidade o tiver visto. As cores e os desenhos de cada uma,
-e o que ainda falta combinar com a comunidade (o alfabeto, por exemplo), estão no `CULTURA.md`
-de cada repositório. Os dados da pesquisa de campo entram nesses repositórios, no ramo `inicio`.
+Duas plataformas novas começaram em 2026-11-19: **Haliti-Paresi** (repositório `paresi`) e
+**Terena** (`terena`), a partir de fontes publicadas.
+
+- **Haliti-Paresi** já está no `master` (2026-12-16), com dicionário, fauna, plantas,
+  enciclopédia, bibliografia e Atividades, publicada antes da revisão da comunidade. Enquanto o
+  endereço <https://paresi.terradoc.org/> não estiver pronto, o site oficial aparece em
+  <https://previews.terradoc.org/paresi/_prod/>. O que falta conferir está no `REVISAO-DADOS.md`.
+- **Terena** tem só a enciclopédia e a bibliografia e está em prévia no ramo `inicio`
+  (<https://previews.terradoc.org/terena/inicio/>); o `master` só recebe o site quando a
+  comunidade o tiver visto.
+
+As cores e os desenhos de cada uma, e o que ainda falta combinar com a comunidade (o alfabeto,
+por exemplo), estão no `CULTURA.md` de cada repositório. Os dados da pesquisa de campo entram
+nesses repositórios: na Terena, no ramo `inicio`; na Haliti-Paresi, num ramo de trabalho que
+chega ao `master` por um pedido de mudança (PR).
 
 Para uma plataforma ainda mais nova, o trabalho se divide assim.
 
